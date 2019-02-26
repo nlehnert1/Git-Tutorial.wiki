@@ -16,7 +16,7 @@ Let's get started!
 ***
 
 # Creating a repository
-The first step to being able to collaborate with your team through Git is to make a repository (hereafter referred to as "repo") that will store all your work. Sign into your Github account and go to your profile. Along the top of your profile you should see a toolbar that has a tab called "Repositories". Clicking that tab will take you to a page that lists all of the repos that you have made under your account. Under the toolbar, click on the green button that says "New".
+The first step to being able to collaborate with your team through Git is to make a repository (hereafter also referred to as "repo") that will store all your work. Sign into your Github account and go to your profile. Along the top of your profile you should see a toolbar that has a tab called "Repositories". Clicking that tab will take you to a page that lists all of the repos that you have made under your account. Under the toolbar, click on the green button that says "New".
 
 ***Insert picture of new repo screen here***
 
