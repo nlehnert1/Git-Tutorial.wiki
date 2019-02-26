@@ -79,3 +79,4 @@ If you forgot to make a .gitignore file in the previous section, I have good new
     # Builds
     *.apk
     *.unitypackage
+Then, save the file as ".gitignore" (with nothing before the .) and *make sure you don't specify the file type.* Save this file as "all types". Git recognizes the extension .gitignore, but won't recognize it if there's a .txt or .doc tacked on to the end.
