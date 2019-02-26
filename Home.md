@@ -83,19 +83,26 @@ If you forgot to make a .gitignore file in the previous section, I have good new
 
 `*.pidb`
 
-*.booproj
-*.svd
-*.pdb
-*.opendb
+`*.booproj`
 
-# Unity3D generated meta files
-*.pidb.meta
-*.pdb.meta
+`*.svd`
 
-# Unity3D Generated File On Crash Reports
-sysinfo.txt
+`*.pdb`
 
-# Builds
-*.apk
-*.unitypackage`
-</code>
+`*.opendb`
+
+`# Unity3D generated meta files`
+
+`*.pidb.meta`
+
+`*.pdb.meta`
+
+`# Unity3D Generated File On Crash Reports`
+
+`sysinfo.txt`
+
+`# Builds`
+
+`*.apk`
+
+`*.unitypackage`
