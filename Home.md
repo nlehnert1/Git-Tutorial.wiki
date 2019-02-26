@@ -27,4 +27,10 @@ Next, you'll choose whether to make your repo public or private. Previously on G
 Last but not least, you can choose to initialize your repo with a README.md file if you so choose, and add a .gitignore file. The next section will go a little more in depth on what a .gitignore file is and what it does, but for now simply select "Unity" from the .gitignore drop down menu. You're now ready to officially create your repo! Click the "Create Repository" button and the first step is now complete.
 ***
 # Creating a .gitignore file
+In this section we'll talk about .gitignore files. The main topics we'll talk about will be:
+- What is a .gitignore file?
+- How does it work?
+- Why do we need it?
 
+### What is a .gitignore file?
+A .gitignore file is a file that Git uses to (as the name implies) ignore certain files when committing to 
