@@ -41,7 +41,8 @@ Github utilizes the power of regular expressions to recognize which folders and/
 Unity generates a LOT of files that store your preferences, settings, and other instance- and session-specific data. These files get very specific, often cataloging things such as which aspects of game objects you currently have expanded and which you have collapsed. While this seems innocent enough, it's important to note that it's virtually impossible to make sure these things are all synchronized across the systems of all your teammates. All these differences can and will lead to merge conflicts, which is why it's so important that these files are ignored when pushing your changes to your repository.
 
 If you forgot to make a .gitignore file in the previous section, I have good news! It's not too late to add one! Open up a blank document in Notepad++ (or the text editor of your choice) and copy in the following code:
-`[Ll]ibrary/
+<code>
+[Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
 [Bb]uild/
@@ -77,3 +78,4 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage`
+</code>
